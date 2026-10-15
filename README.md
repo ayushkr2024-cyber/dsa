@@ -40,5 +40,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0595-big-countries](https://github.com/ayushkr2024-cyber/dsa/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/ayushkr2024-cyber/dsa/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
