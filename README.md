@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ayushkr2024-cyber/dsa/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/ayushkr2024-cyber/dsa/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/ayushkr2024-cyber/dsa/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ayushkr2024-cyber/dsa/tree/master/1757-recyclable-and-low-fat-products) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ayushkr2024-cyber/dsa/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
