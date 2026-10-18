@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [2235-add-two-integers](https://github.com/ayushkr2024-cyber/dsa/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/2396-strictly-palindromic-number) |
+| [3870-count-commas-in-range](https://github.com/ayushkr2024-cyber/dsa/tree/master/3870-count-commas-in-range) |
 ## Newton's Method
 |  |
 | ------- |
