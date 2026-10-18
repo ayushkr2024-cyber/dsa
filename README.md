@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [2235-add-two-integers](https://github.com/ayushkr2024-cyber/dsa/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/2396-strictly-palindromic-number) |
 ## Newton's Method
 |  |
 | ------- |
@@ -69,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
+## Two Pointers
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/2396-strictly-palindromic-number) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
