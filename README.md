@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/ayushkr2024-cyber/dsa/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/ayushkr2024-cyber/dsa/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0509-fibonacci-number) |
