@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ayushkr2024-cyber/dsa/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
 ## Binary Search
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ayushkr2024-cyber/dsa/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/ayushkr2024-cyber/dsa/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [2235-add-two-integers](https://github.com/ayushkr2024-cyber/dsa/tree/master/2235-add-two-integers) |
 ## Newton's Method
 |  |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 ## Recursion
 |  |
 | ------- |
@@ -54,4 +57,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ayushkr2024-cyber/dsa/tree/master/0001-two-sum) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
