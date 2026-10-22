@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/ayushkr2024-cyber/dsa/tree/master/0125-valid-palindrome) |
 | [2396-strictly-palindromic-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/2396-strictly-palindromic-number) |
 ## Brainteaser
 |  |
@@ -93,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/ayushkr2024-cyber/dsa/tree/master/0867-transpose-matrix) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/ayushkr2024-cyber/dsa/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
