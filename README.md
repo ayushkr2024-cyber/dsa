@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/ayushkr2024-cyber/dsa/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/ayushkr2024-cyber/dsa/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/ayushkr2024-cyber/dsa/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
 | [0867-transpose-matrix](https://github.com/ayushkr2024-cyber/dsa/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/ayushkr2024-cyber/dsa/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/ayushkr2024-cyber/dsa/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ayushkr2024-cyber/dsa/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
 ## Minimax
 |  |
 | ------- |
@@ -112,4 +114,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/ayushkr2024-cyber/dsa/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/ayushkr2024-cyber/dsa/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ayushkr2024-cyber/dsa/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
