@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ayushkr2024-cyber/dsa/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/ayushkr2024-cyber/dsa/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/ayushkr2024-cyber/dsa/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ayushkr2024-cyber/dsa/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/ayushkr2024-cyber/dsa/tree/master/0118-pascals-triangle) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/ayushkr2024-cyber/dsa/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ayushkr2024-cyber/dsa/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/ayushkr2024-cyber/dsa/tree/master/0441-arranging-coins) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
