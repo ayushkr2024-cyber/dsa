@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/ayushkr2024-cyber/dsa/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/ayushkr2024-cyber/dsa/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/ayushkr2024-cyber/dsa/tree/master/0347-top-k-frequent-elements) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0867-transpose-matrix](https://github.com/ayushkr2024-cyber/dsa/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/ayushkr2024-cyber/dsa/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ayushkr2024-cyber/dsa/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/ayushkr2024-cyber/dsa/tree/master/0441-arranging-coins) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ayushkr2024-cyber/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [1539-kth-missing-positive-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/1539-kth-missing-positive-number) |
 ## Math
 |  |
