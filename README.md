@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/ayushkr2024-cyber/dsa/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/ayushkr2024-cyber/dsa/tree/master/0069-sqrtx) |
+| [0263-ugly-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0263-ugly-number) |
 | [0441-arranging-coins](https://github.com/ayushkr2024-cyber/dsa/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/ayushkr2024-cyber/dsa/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/ayushkr2024-cyber/dsa/tree/master/0877-stone-game) |
